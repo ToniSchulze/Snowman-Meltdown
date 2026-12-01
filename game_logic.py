@@ -39,4 +39,4 @@ def play_game():
         # Aktualisiere die Liste der geratenen Buchstaben.
         guessed_letters.append(guess)
         display_game_state(mistakes, secret_word, guessed_letters)
-
+    print(f"GameOver The word was: {secret_word}")
