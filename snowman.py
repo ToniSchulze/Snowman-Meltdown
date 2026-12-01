@@ -60,10 +60,11 @@ def play_game():
     print("Welcome to Snowman Meltdown!")
     display_game_state(mistakes, secret_word, guessed_letters)
 
-    # TODO: Build your game loop here.
-    guess = input("Guess a letter: ").lower()
-    print("You guessed:", guess)
-
+    while mistakes < 4:
+        guess = input("Guess a letter: ").lower()
+        print("You guessed:", guess)
+        display_game_state(mistakes, secret_word, guess)
+        mistakes += 1
 
 if __name__ == "__main__":
     play_game()
