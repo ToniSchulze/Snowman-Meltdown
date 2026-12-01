@@ -44,3 +44,8 @@ def play_game():
         guessed_letters.append(guess)
         display_game_state(mistakes, secret_word, guessed_letters)
     print(f"GameOver The word was: {secret_word}")
+    new_game = input("Play again ? Y for Yes N for No")
+    if new_game == "Y":
+        play_game()
+    else:
+        print("Bye")
