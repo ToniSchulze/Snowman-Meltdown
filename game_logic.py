@@ -35,7 +35,11 @@ def play_game():
     while mistakes < 4:
         stage_mistakes = display_game_state(mistakes, secret_word, guessed_letters)
         guess = input("Guess a letter: ").lower()
-        print("You guessed:", guess)
+        if len(guess) == 1:
+            print("You guessed:", guess)
+        if len(guess) != 1:
+            print("Only a single alphabetical character is accepted.")
+            break
         # Aktualisiere die Liste der geratenen Buchstaben.
         guessed_letters.append(guess)
         display_game_state(mistakes, secret_word, guessed_letters)
