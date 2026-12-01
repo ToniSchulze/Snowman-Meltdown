@@ -50,8 +50,11 @@ def display_game_state(mistakes, secret_word, guessed_letters):
             display_word += letter + " "
         else:
             display_word += "_ "
+            # Erhöhe die Fehleranzahl, wenn das Rateergebnis falsch ist.
+            mistakes += 1
     print("Word: ", display_word)
     print("\n")
+    return mistakes
 
 def play_game():
     secret_word = get_random_word()
@@ -61,10 +64,13 @@ def play_game():
     display_game_state(mistakes, secret_word, guessed_letters)
 
     while mistakes < 4:
+        stage_mistakes = display_game_state(mistakes, secret_word, guessed_letters)
         guess = input("Guess a letter: ").lower()
         print("You guessed:", guess)
-        display_game_state(mistakes, secret_word, guess)
-        mistakes += 1
+        # Aktualisiere die Liste der geratenen Buchstaben.
+        guessed_letters.append(guess)
+        display_game_state(mistakes, secret_word, guessed_letters)
+
 
 if __name__ == "__main__":
     play_game()
