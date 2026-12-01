@@ -28,7 +28,7 @@ STAGES = [
      /___\\ 
      (o
      """,
- ]
+
     # Stage 4: Snowman completely melted
      """
       ___  
