@@ -23,6 +23,7 @@ def display_game_state(mistakes, secret_word, guessed_letters):
             mistakes += 1
     print("Word: ", display_word)
     print("\n")
+    # optimizing Clearer Display
     return mistakes
 
 def play_game():
