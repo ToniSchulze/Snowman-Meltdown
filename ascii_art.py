@@ -22,9 +22,17 @@ STAGES = [
      /___\\ 
      (o o) 
      """,
-     # Stage 3: Snowman completely melted
+     # Stage 3: Snowman one eye
+     """
+      ___  
+     /___\\ 
+     (o
+     """,
+ ]
+    # Stage 4: Snowman completely melted
      """
       ___  
      /___\\ 
      """
  ]
+
